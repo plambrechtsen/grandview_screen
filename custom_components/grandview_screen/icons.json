@@ -1,0 +1,10 @@
+{
+  "entity": {
+    "cover": {
+      "screen": {
+        "default": "mdi:projector-screen-variant-off-outline",
+        "state": { "closed": "mdi:projector-screen-variant-outline" }
+      }
+    }
+  }
+}

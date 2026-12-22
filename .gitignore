@@ -1,0 +1,7 @@
+# Browser captures contain the screen's passwords
+*.har
+
+__pycache__/
+.pytest_cache/
+.venv/
+.DS_Store

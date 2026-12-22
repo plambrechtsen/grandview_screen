@@ -1,0 +1,45 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Grandview projector screen",
+        "description": "Enter the IP address of the screen.",
+        "data": {
+          "host": "IP address"
+        },
+        "data_description": {
+          "host": "For example 192.168.1.50. Configure this on the projector screen itself"
+        }
+      },
+      "reconfigure": {
+        "title": "Change IP address",
+        "data": {
+          "host": "IP address"
+        },
+        "data_description": {
+          "host": "The new IP address of this screen."
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "No Grandview screen answered at that address."
+    },
+    "abort": {
+      "already_configured": "This screen is already configured.",
+      "reconfigure_successful": "The IP address was updated.",
+      "wrong_device": "A different screen answered at that address."
+    }
+  },
+  "entity": {
+    "cover": {
+      "screen": {
+        "state": {
+          "closed": "Open",
+          "closing": "Opening",
+          "open": "Closed",
+          "opening": "Closing"
+        }
+      }
+    }
+  }
+}

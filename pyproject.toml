@@ -1,0 +1,24 @@
+# Project metadata and development tools. Home Assistant and HACS don't read this
+# file: they use hacs.json and custom_components/grandview_screen/manifest.json.
+[project]
+name = "grandview-screen"
+version = "1.0.0"
+description = "Home Assistant integration for Grandview projector screens"
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+requires-python = ">=3.14.2"
+
+[project.urls]
+Repository = "https://github.com/plambrechtsen/grandview_screen"
+Issues = "https://github.com/plambrechtsen/grandview_screen/issues"
+
+[dependency-groups]
+dev = ["pytest-homeassistant-custom-component"]
+
+[tool.setuptools]
+packages = []
+
+[tool.pytest.ini_options]
+asyncio_mode = "auto"
+testpaths = ["tests"]
